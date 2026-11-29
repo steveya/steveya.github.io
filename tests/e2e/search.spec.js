@@ -24,12 +24,12 @@ test('Search filters listings by query', async ({ page }) => {
     const initialTitles = await visibleTitles(page);
     expect(initialTitles.length).toBeGreaterThan(5);
 
-    await page.fill('#post-search', 'XGBSTES');
+    await page.fill('#post-search', 'Vasicek');
     await page.waitForTimeout(200);
 
     const filteredTitles = await visibleTitles(page);
     expect(filteredTitles.length).toBeGreaterThan(0);
-    expect(filteredTitles.join('\n')).toContain('Volatility Forecasts (Part 3 - XGBSTES Algorithm 2)');
+    expect(filteredTitles.join('\n')).toContain('Short Rate Models (Part 3: Introducing Vasicek Model)');
 
     await page.fill('#post-search', 'zzzzzzzz-nope');
     await page.waitForTimeout(200);

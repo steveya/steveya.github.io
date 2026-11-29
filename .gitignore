@@ -36,6 +36,18 @@ assets/.DS_Store
 **/*.py[cod]
 **/*.bak
 
+# Local agent instructions, skills, and Synapse stores (keep local, do not publish)
+AGENTS.md
+**/AGENTS.md
+CLAUDE.md
+**/CLAUDE.md
+GEMINI.md
+**/GEMINI.md
+.agents/
+.claude/
+.codex/
+.synapse/
+
 # Local alphaforge caches (not part of the post)
 **/.af_store/
 **/.af_cache/

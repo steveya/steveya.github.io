@@ -1,7 +1,9 @@
 # Stealth drafts (never publish)
 drafts/
 posts/**/draft.ipynb
-posts/**/_draft.ipynb
+posts/**/draft*.ipynb
+posts/**/draft*.qmd
+posts/**/_draft*
 posts/**/.ipynb_checkpoints/
 posts/**/calibration_*.ipynb
 posts/**/_checks/

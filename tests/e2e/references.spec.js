@@ -21,13 +21,20 @@ test('render scope includes only public site sources', async () => {
     expect(inputs.sort()).toEqual(expected.sort());
 });
 
-test('Volatility Forecasts Part 3 renders references', async ({ page }) => {
-    await page.goto('/posts/volatility-forecasts-3/index.html');
+test('Volatility Forecasts Part 1 renders references', async ({ page }) => {
+    await page.goto('/posts/volatility-forecasts-1/index.html');
 
     const refs = page.locator('#refs');
     await expect(refs).toBeVisible();
 
-    // Ensure the bibliography contains the two expected entries.
-    await expect(page.locator('#ref-taylor2004')).toBeVisible();
-    await expect(page.locator('#ref-liu2020')).toBeVisible();
+    await expect(page.locator('#ref-engle1982')).toBeVisible();
+    await expect(page.locator('#ref-bollerslev1986')).toBeVisible();
+});
+
+test('Series and Projects pages omit unpublished volatility-forecasts drafts', async ({ page }) => {
+    for (const url of ['/pages/series.html', '/pages/projects.html']) {
+        await page.goto(url);
+        const hrefs = await page.$$eval('a[href]', (els) => els.map((el) => el.getAttribute('href') || ''));
+        expect(hrefs.some((href) => /volatility-forecasts-(?:[2-9]|10)\b/.test(href))).toBe(false);
+    }
 });

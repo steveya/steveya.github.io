@@ -3,7 +3,7 @@ projects:
     title: "Volatility Forecasting"
     order: 10
     status: active
-    summary: "My work on volatility forecasting. How far can we go by extending a simple exponential smoothing filter?"
+    summary: "Essays and empirical research on measuring, modeling, and forecasting financial volatility."
     repo_links:
       - label: "Research Code"
         text: "volatility-forecast examples"

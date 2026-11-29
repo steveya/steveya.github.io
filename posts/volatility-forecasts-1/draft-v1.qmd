@@ -8,11 +8,12 @@ series-id: "volatility-forecasting"
 series-title: "Volatility Forecasts"
 series-part: 1
 project-ids: [volatility-forecasting]
+draft: true
 ---
-#### Updates
-20260113: This post is updated with more mathematical analysis
 
-(The code for this post can be found in the [Github repository](https://github.com/steveya/volatility-forecast/examples/volatility_forecast_1.py).)
+I have never liked exponential average. I understand that it is a strange thing to dislike, but it's true: I hate exponential average. There, I said it. Yet I still use it everyday. Do not get me wrong, I tried to move away from it, and I tried very hard, and I even tried to dissuade people from using it, but it is difficult when the other popular alternative is the rolling average, which I dislike even more.
+
+One might ask why I have such a disdain for a model that is so "simple", "intuitive", and "effective" even. 
 
 ## Introduction
 

@@ -8,6 +8,7 @@ series-id: "volatility-forecasting"
 series-title: "Volatility Forecasts"
 series-part: 3
 project-ids: [volatility-forecasting]
+draft: true
 ---
 (Code snippets for this post can be found in the [Github repository](https://github.com/steveya/volatility-forecast/blob/main/examples/volatility_forecast_2.py).)
 Update: added discussion and a new fitting algorithm

@@ -24,7 +24,7 @@ sidebar:
     - text: "All notes"
       href: pages/notes.qmd
     - text: "Volatility Forecasts"
-      href: posts/volatility-forecasts-1/index.qmd
+      href: posts/volatility-forecasts-1/index.ipynb
     - text: "Signature Methods"
       href: posts/signature-method-1/index.qmd
     - text: "Short Rate Models"
